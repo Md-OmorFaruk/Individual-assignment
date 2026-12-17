@@ -1,5 +1,7 @@
 # Individual-assignment
+### **Important: Before Running the Notebook**
 
+Please upload the provided CSV dataset to Google Colab before running the `.ipynb` notebook. Once the dataset has been uploaded, select **Runtime → Run all** to execute all cells and reproduce the model results, performance metrics and visualisations.
 Binary Classification Using Random Forest and XGBoost
 MLNN Individual Assignment — 2026A
 Student name: Md. Omor Faruk
